@@ -5,6 +5,8 @@
 * Memory Management
 * Processes
 * Scheduler
-* System Calls
+* [[System Calls|System-Calls]]
+    + [[x86|System-Calls#x86]]
+    + [[POSIX|System-Calls#posix-standard]]
 * Devices Manager
 * Virtual Filesystem
