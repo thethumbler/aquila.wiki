@@ -4,6 +4,7 @@
     + [[x86|CPU-Initialization#x86]]
 * Memory Management
 * Processes
+* Threads
 * Scheduler
 * [[System Calls|System-Calls]]
     + [[x86|System-Calls#x86]]
