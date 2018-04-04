@@ -1,4 +1,4 @@
-Since Aquila targets ISA transparency, all files relevant for booting should be fully contained in `kernel/arch/{ARCH}/boot/`
+All files relevant for booting should be fully contained in `kernel/arch/{ARCH}/boot/`
 
 The following are the supported architectures and platforms:
 # x86
@@ -17,8 +17,11 @@ Here is how `early_init` is defined, it just maps the kernel to VMA (=0xC0000000
 ```C
 void early_init(void)
 {
-    switch_to_higher_half();   /* Sets up a basic paging structure so kernel is mapped to VMA */
+    /* Set up a basic paging structure so kernel is mapped to VMA */
+    switch_to_higher_half();
     /* Fix esp by adding VMA to it */
+    asm volatile ("addl %0, %%esp"::"g"(VMA((uintptr_t) 0)):"esp");
+
     cpu_init();
 }
 ```
