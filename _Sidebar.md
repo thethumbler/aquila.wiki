@@ -11,4 +11,5 @@
     + [[POSIX|System-Calls#posix-standard]]
 * Devices Manager
 * [[Virtual Filesystem|Virtual-Filesystem]]
+    + [[Inodes Table|itbl]]
     + [[POSIX|VFS-POSIX-Subsystem]]
