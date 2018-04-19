@@ -26,7 +26,7 @@ struct inode {
     queue_t     *write_queue; /* Optional write_queue for blocking I/O */
 };
 ```
-inodes are unique and only one copy is permitted for each file in use (with the references count kept in `ref` member of the structure). To facilitate uniqueness, each filesystem handler must ensure that any open request to the same file must return the same inode, for that the fs handler may either use `itbl` or provide its own implementation.
+inodes are unique and only one copy is permitted for each file in use (with the references count kept in `ref` member of the structure). To facilitate uniqueness, each filesystem handler must ensure that any open request to the same file must return the same inode, for that the fs handler may either use [[itbl]] or provide its own implementation.
 
 ## vnode
 Unlike inodes, vnodes are stripped down versions used during lookup and other various parts. vnodes may not be unique, they serve only as a pointer to an inode. Its implementation looks like
