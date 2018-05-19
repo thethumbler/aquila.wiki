@@ -1,3 +1,4 @@
+* [[Build Instructions|build-instructions]]
 * [[Boot Process|Boot-Process]]
     + [[x86|Boot-Process#x86]]
 * [[CPU Initialization|CPU-Initialization]]
