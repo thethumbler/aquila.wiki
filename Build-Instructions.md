@@ -10,6 +10,10 @@ You may use the following command to install the required packages
 ```sh
 sudo apt install texinfo grub-pc-bin xorriso
 ```
+* Fedora
+```sh
+sudo dnf install texinfo grub-pc-bin xorriso
+```
 * Please edit this page to add instructions for other distros.
 
 I'll assume you've cloned the repository and cd-ed into it.
