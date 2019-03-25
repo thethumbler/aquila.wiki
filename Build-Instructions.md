@@ -12,7 +12,9 @@ sudo apt install texinfo grub-pc-bin xorriso
 ```
 * Fedora
 ```sh
-sudo dnf install texinfo grub-pc-bin xorriso
+sudo dnf install texinfo
+sudo dnf install grub-pc-bin
+sudo dnf install xorriso
 ```
 * Please edit this page to add instructions for other distros.
 
