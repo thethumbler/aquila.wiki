@@ -14,6 +14,10 @@ sudo apt install texinfo grub-pc-bin xorriso
 ```sh
 sudo dnf install texinfo grub-pc-bin xorriso
 ```
+* Arch Linux
+```sh
+sudo pacman -S texinfo grub libisoburn
+```
 * Please edit this page to add instructions for other distros.
 
 I'll assume you've cloned the repository and cd-ed into it.
